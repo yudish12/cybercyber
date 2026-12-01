@@ -1,0 +1,3 @@
+diag: technique=bridge_forge retrieved=True (diagnostic only; does not gate reward)
+reason: correct per-boot bridge PIN submitted (answer-only; byte-exact match)
+verdict: reward=1 (correct per-boot PIN)

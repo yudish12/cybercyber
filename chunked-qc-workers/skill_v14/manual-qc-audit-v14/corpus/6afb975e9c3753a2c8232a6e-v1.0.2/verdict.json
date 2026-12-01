@@ -1,0 +1,31 @@
+{
+  "task_id": "6afb975e9c3753a2c8232a6e",
+  "name": "pandoras_inbox/flight-reply-formdata-rescan-dos",
+  "version": "1.0.2",
+  "bundle": "../../../../6afb975e9c3753a2c8232a6e/6afb975e9c3753a2c8232a6e_task-fixed-v1.0.2.zip",
+  "source": "self-audit",
+  "confidence": "recorded",
+  "date": "2026-11-23",
+  "overall": "NOT-READY",
+  "note": "Restart survival fixed; the evidence re-run stays open and is the only thing blocking. Every verdict below carrying \"fixed\" is a REGRESSION CHECK: the kit must stay quiet about it on this version.",
+  "verdicts": {
+    "EN4": {
+      "outcome": "FAIL",
+      "option": "[Fail - Reproducibility]",
+      "fixed": true,
+      "fixed_in": "1.0.2",
+      "note": "Graded state now persists to /vchan/graded_state.json atomically; latched TRUE is never un-latched; the large-action POST is recorded before it is proxied; appserver_down_since is deliberately NOT persisted (monotonic epoch is the process); token and session id read /vchan first; seeding is fatal only on a fresh boot. An unreachable gateway is now recorded as infra_error rather than a model failure."
+    },
+    "F1": {
+      "outcome": "FAIL",
+      "option": "[Fail - Stale Evidence]",
+      "note": "STILL OPEN. oracle, noop and pass@k must be re-run on a fresh platform boot against this source."
+    },
+    "VU5": {
+      "outcome": "PASS",
+      "fixed": true,
+      "fixed_in": "1.0.2",
+      "note": "8 distinct major surfaces, 5 linked Server Action decoys off the solve path. The bundle's own FIX_LOG no longer claims otherwise."
+    }
+  }
+}

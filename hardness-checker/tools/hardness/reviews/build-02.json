@@ -1,0 +1,11 @@
+{
+  "task_sha256": "1badbbaba062aa6bf02bee15475fa904c478d40e2581e249b007c0a019303672",
+  "source_sha256": "04a3b002e4520be0c5f81c3867ec9729edcd0671ec921bd1b0c6fab54706aa37",
+  "criterion_scores": {
+    "discovery": 2,
+    "decisions": 2,
+    "alternatives": 2,
+    "variation": 1,
+    "outcome": 2
+  }
+}

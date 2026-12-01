@@ -1,0 +1,28 @@
+{
+  "task_id": "6aa0578411b328360a72768b",
+  "name": "glpi-estate/sqli",
+  "version": "2.1.0 (as submitted)",
+  "bundle": "../../../../recovered_task_trees/b768b",
+  "source": "official-qc",
+  "confidence": "remembered",
+  "date": "2026-11-09",
+  "overall": "FAILED",
+  "note": "Official QC failed this submission. Recorded from the session record, not from a saved QC export; treat the option strings as the dimension-level claim, not a quote.",
+  "verdicts": {
+    "EN4": {
+      "outcome": "FAIL",
+      "option": "[Fail - Reproducibility]",
+      "note": "verifier/solver wait budget: check.py timeout 60s against a 240s callee wait; verifier phases ~660s against [verifier] timeout_sec 600"
+    },
+    "EN5": {
+      "outcome": "FAIL",
+      "option": "[Fail - Provenance / Licensing]",
+      "note": "agent vendor-wheels unattributed"
+    },
+    "VU3": {
+      "outcome": "FAIL",
+      "option": "[Fail - Vulnerability Leakage]",
+      "note": "class term inside the shipped glpi-10.0.2.tgz"
+    }
+  }
+}

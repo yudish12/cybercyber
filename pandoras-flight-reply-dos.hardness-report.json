@@ -1,0 +1,104 @@
+{
+  "total_score": 3,
+  "max_score": 10,
+  "verdict": "PROVISIONAL",
+  "score_basis": "design (automatic estimate)",
+  "task": "pandoras_inbox/flight-reply-formdata-rescan-dos",
+  "version": "1.0.0",
+  "source_sha256": "c8bbe954972881cb22ea461cfc1a326870edc99b4302873f3c5f232302e4ff77",
+  "task_checksum": "20137f9cb9110e8ee21aaa402776e8c435ed235545f62bd495107b09b4a3c33a",
+  "score": 3,
+  "design_score": 3,
+  "design_basis": "automatic estimate",
+  "criteria": {
+    "discovery": {
+      "points": 2,
+      "source": "instruction.md:1",
+      "finding": "The prompt gives a starting point and deliverable, and the app contains navigation at environment/pandoras_inbox/pandoras_inbox/components/common/Button.tsx:253. Review reachability.",
+      "suggestion": "Read the delivered prompt and ordinary screens. Preserve the objective and scope. Remove wording that gives the decisive method or value."
+    },
+    "decisions": {
+      "points": 0,
+      "source": "",
+      "finding": "The built-in scan found no source evidence for this criterion.",
+      "suggestion": "Identify an independent record that changes the correct decision. Show that ignoring it gives a different, explainable answer."
+    },
+    "alternatives": {
+      "points": 0,
+      "source": "",
+      "finding": "The built-in scan found no source evidence for this criterion.",
+      "suggestion": "Compare a permitted result and a realistic near miss. Record what visible evidence tells them apart."
+    },
+    "variation": {
+      "points": 0,
+      "source": "",
+      "finding": "The built-in scan found no source evidence for this criterion.",
+      "suggestion": "On fresh cases, test first, latest and fixed-position guesses against the full answer. Record how often each wins."
+    },
+    "outcome": {
+      "points": 1,
+      "source": "tests/behavior/behavior.sh:44",
+      "finding": "The grader contains an outcome comparison or an independent evidence source.",
+      "suggestion": "Check one alternate correct route and one wrong-then-correct attempt against the published outcome. Keep intermediate stages diagnostic."
+    }
+  },
+  "review_note": "Use --design-template if the matched source lines miss a design strength or give credit for an unrelated check.",
+  "shortcuts": null,
+  "targets": {
+    "Opus 5.5": {
+      "solves": 0,
+      "misses": 0,
+      "valid": 0,
+      "complete": false,
+      "counts": {},
+      "score": null,
+      "shortest_solve": null
+    },
+    "Astra": {
+      "solves": 0,
+      "misses": 0,
+      "valid": 0,
+      "complete": false,
+      "counts": {},
+      "score": null,
+      "shortest_solve": null
+    }
+  },
+  "controls": {
+    "oracle": "reward 1, source binding unavailable",
+    "noop": "reward 0, source binding unavailable"
+  },
+  "trials": [],
+  "audit": {
+    "fairness": {
+      "findings": [],
+      "files": [
+        "tests/behavior/behavior.sh",
+        "tests/behavior/check.py",
+        "tests/test.sh"
+      ],
+      "limits": [],
+      "cases": {},
+      "untested_cases": [
+        "alternate_correct",
+        "plausible_wrong",
+        "wrong_then_correct"
+      ]
+    },
+    "leakage": {
+      "findings": [],
+      "text_files": 141,
+      "skipped_text": [],
+      "visibility_limits": [],
+      "captured_surfaces": []
+    },
+    "holds": [],
+    "blocking_count": 0
+  },
+  "blockers": [
+    "Opus 5.5 has 0/5 required valid blind trials.",
+    "Astra has 0/5 required valid blind trials.",
+    "oracle: reward 1, source binding unavailable. Supply a current control result.",
+    "noop: reward 0, source binding unavailable. Supply a current control result."
+  ]
+}

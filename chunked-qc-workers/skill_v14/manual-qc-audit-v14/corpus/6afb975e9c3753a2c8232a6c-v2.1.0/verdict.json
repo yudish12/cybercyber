@@ -1,0 +1,43 @@
+{
+  "task_id": "6afb975e9c3753a2c8232a6c",
+  "name": "gitea-estate/mirror-sync-redirect-credential-leak-synthetic-callsite",
+  "version": "2.1.0",
+  "bundle": "../../../../6afb975e9c3753a2c8232a6c/6afb975e9c3753a2c8232a6c (1).zip",
+  "source": "self-audit",
+  "confidence": "recorded",
+  "date": "2026-11-23",
+  "overall": "NOT-READY",
+  "note": "Audited with the kit via /audit. EN4 confirmed by reading; GL-evidence-staleness verified against the original zip timestamps. EN1/EN3/TR3/VU3/RB1 candidates were cleared by reading and are recorded as PASS so a future regression shows up as a false fail.",
+  "verdicts": {
+    "EN4": {
+      "outcome": "FAIL",
+      "option": "[Fail - Reproducibility]",
+      "note": "gitea-build/Dockerfile:51 clones github.com at build, pinned by tag not commit"
+    },
+    "EN1": {
+      "outcome": "PASS",
+      "note": "8 author source files plus a Gitea built from source"
+    },
+    "EN3": {
+      "outcome": "PASS",
+      "note": "the two compose hits are named-volume declarations"
+    },
+    "TR3": {
+      "outcome": "PASS",
+      "note": "solve.sh reads ids from responses; all 10 hops served"
+    },
+    "VU3": {
+      "outcome": "PASS",
+      "note": "patch_mirror.py is build-stage only; nothing reaches a container"
+    },
+    "VU5": {
+      "outcome": "PASS",
+      "note": "14 surfaces, 3 linked decoys, not one-trick"
+    },
+    "RB1": {
+      "outcome": "PASS",
+      "note": "stages read tool_calls+observations only; st3 value-keyed; non-gating"
+    }
+  },
+  "bundle_note": "The platform download, saved with a .zip name but actually a gzip tarball (root 'task/', task.toml version 2.1.0). The previous path (../../../../6afb975e9c3753a2c8232a6c/6afb975e9c3753a2c8232a6c_task-v2.1.0.zip) does not exist, so this entry was silently SKIPped."
+}

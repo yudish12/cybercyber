@@ -1,0 +1,169 @@
+{
+    "id": "db59ace2-9971-498a-86ae-7196c21c1d68",
+    "task_name": "grafana/pubdash-annotations",
+    "trial_name": "task__L9oV2St",
+    "trial_uri": "file:///tmp/harbor-archieqc-6ddc57f9d6ff654c-ydse9w9e/jobs/archieqc-6ddc57f9d6ff654c/task__L9oV2St",
+    "task_id": {
+        "path": "/tmp/harbor-archieqc-6ddc57f9d6ff654c-ydse9w9e/dataset_tasks/task"
+    },
+    "source": "dataset_tasks",
+    "task_checksum": "360752e715e684ab87c8f684aed447d2b5a80fcf367bdfef0f5742c81b69e7c5",
+    "config": {
+        "task": {
+            "path": "/tmp/harbor-archieqc-6ddc57f9d6ff654c-ydse9w9e/dataset_tasks/task",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "s3_url": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "dataset_tasks"
+        },
+        "trial_name": "task__L9oV2St",
+        "trials_dir": "/tmp/harbor-archieqc-6ddc57f9d6ff654c-ydse9w9e/jobs/archieqc-6ddc57f9d6ff654c",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/fireworks_ai/deepseek-v4p1-flash-1017",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "max_turns": 200
+            },
+            "env": {
+                "ANTHROPIC_API_KEY": "${ANTHROPIC_API_KEY}",
+                "ANTHROPIC_BASE_URL": "https://litellm-proxy.ml.scale.com",
+                "GEMINI_API_KEY": "${GEMINI_API_KEY}",
+                "GOOGLE_GEMINI_BASE_URL": "https://litellm-proxy.ml.scale.com",
+                "LITELLM_API_KEY": "${LITELLM_API_KEY}",
+                "LITELLM_ATTRIBUTION_BODY": "{\"user\":\"6a97344cdf04bf9f053a4098\",\"metadata\":{\"tags\":[\"useCase:harbor-delivery\",\"projectId:6a97344cdf04bf9f053a4098\",\"customerId:65cbc42b32ffab95dd54b864\",\"harborRunId:6b0c433c1ed67e4865f8f2a2\"]}}",
+                "LITELLM_ATTRIBUTION_HEADER": "{\"x-litellm-tags\":\"useCase:harbor-delivery,projectId:6a97344cdf04bf9f053a4098,customerId:65cbc42b32ffab95dd54b864,harborRunId:6b0c433c1ed67e4865f8f2a2\",\"x-litellm-end-user-id\":\"6a97344cdf04bf9f053a4098\"}",
+                "LITELLM_BASE_URL": "https://litellm-proxy.ml.scale.com",
+                "LLM_API_KEY": "${LLM_API_KEY}",
+                "LLM_BASE_URL": "https://litellm-proxy.ml.scale.com",
+                "MUSE_BASE_URL": "https://litellm-proxy.ml.scale.com/v1",
+                "OPENAI_API_BASE": "https://litellm-proxy.ml.scale.com/v1",
+                "OPENAI_API_KEY": "${OPENAI_API_KEY}",
+                "OPENAI_BASE_URL": "https://litellm-proxy.ml.scale.com/v1"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "scale-sandbox",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {
+                "customer": "65cbc42b32ffab95dd54b864",
+                "labels": {
+                    "harbor.run_id": "6b0c433c1ed67e4865f8f2a2"
+                },
+                "product": "harbor-delivery",
+                "project_id": "6a97344cdf04bf9f053a4098",
+                "team": "gen_ai"
+            },
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "797d331c-7c5f-482c-9351-227eb9d824a1",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "fireworks_ai/deepseek-v4p1-flash-1017",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 112423,
+        "n_cache_tokens": 93932,
+        "n_output_tokens": 7694,
+        "cost_usd": null,
+        "model_usage": {
+            "accounts/fireworks/models/deepseek-v4p1-flash-1017": {
+                "n_input_tokens": 112423,
+                "n_cache_tokens": 93932,
+                "n_output_tokens": 7694,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 11,
+            "api_request_times_msec": [
+                1589.3898010253906,
+                2853.7867069244385,
+                5315.489768981934,
+                2543.2333946228027,
+                2875.6260871887207,
+                6728.447914123535,
+                3707.4031829833984,
+                3816.465377807617,
+                9680.696249008179,
+                1461.740493774414,
+                1283.4703922271729
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-11-29T15:22:45.578280Z",
+    "finished_at": "2026-11-29T15:41:06.497941Z",
+    "environment_setup": {
+        "started_at": "2026-11-29T15:22:45.849151Z",
+        "finished_at": "2026-11-29T15:39:52.247328Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-29T15:39:52.247563Z",
+        "finished_at": "2026-11-29T15:39:54.967022Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-29T15:39:54.967190Z",
+        "finished_at": "2026-11-29T15:40:53.208513Z"
+    },
+    "verifier": {
+        "started_at": "2026-11-29T15:40:53.608563Z",
+        "finished_at": "2026-11-29T15:40:54.943651Z"
+    },
+    "step_results": null
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "requirementId": "6af36f8544575025801875c4",
+    "status": "completed",
+    "qcRunnerRef": "lighthouse/eval",
+    "backendRunId": "6b0c433c1ed67e4865f8f2a4",
+    "idempotencyKey": "6ddc57f9d6ff654cd4476d4fb8fec36d",
+    "details": {
+      "lighthouse": {
+        "jobId": "6b0c433c1ed67e4865f8f2a4",
+        "harborRunId": "6b0c433c1ed67e4865f8f2a2",
+        "trials": [
+          {
+            "trialID": "task__33s3naF",
+            "taskID": "task",
+            "status": "completed",
+            "reward": 0
+          },
+          {
+            "trialID": "task__JtGhcj4",
+            "taskID": "task",
+            "status": "completed",
+            "reward": 1
+          },
+          {
+            "trialID": "task__5nmmHqj",
+            "taskID": "task",
+            "status": "completed",
+            "reward": 1
+          },
+          {
+            "trialID": "task__L9oV2St",
+            "taskID": "task",
+            "status": "completed",
+            "reward": 0
+          },
+          {
+            "trialID": "task__r2tQQ89",
+            "taskID": "task",
+            "status": "completed",
+            "reward": 0
+          }
+        ],
+        "url": "https://insights-platform.internal.scale.com/jobs/6b0c433c1ed67e4865f8f2a2"
+      }
+    },
+    "files": [
+      {
+        "name": "lighthouse-run-6b0c433c1ed67e4865f8f2a2.zip",
+        "url": "scale-cds://65cbc42b32ffab95dd54b864/xpowS1kGzXQCSAc#s3/scale-cds-public-us-west-2",
+        "contentType": "application/zip"
+      }
+    ]
+  }
+]

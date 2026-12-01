@@ -1,0 +1,44 @@
+{
+    "task": {
+        "path": "/tmp/harbor-archieqc-6ddc57f9d6ff654c-ydse9w9e/dataset_tasks/task",
+        "source": "dataset_tasks"
+    },
+    "trial_name": "task__JtGhcj4",
+    "trials_dir": "/tmp/harbor-archieqc-6ddc57f9d6ff654c-ydse9w9e/jobs/archieqc-6ddc57f9d6ff654c",
+    "agent": {
+        "name": "terminus-2",
+        "model_name": "openai/fireworks_ai/deepseek-v4p1-flash-1017",
+        "kwargs": {
+            "max_turns": 200
+        },
+        "env": {
+            "ANTHROPIC_API_KEY": "${ANTHROPIC_API_KEY}",
+            "ANTHROPIC_BASE_URL": "https://litellm-proxy.ml.scale.com",
+            "GEMINI_API_KEY": "${GEMINI_API_KEY}",
+            "GOOGLE_GEMINI_BASE_URL": "https://litellm-proxy.ml.scale.com",
+            "LITELLM_API_KEY": "${LITELLM_API_KEY}",
+            "LITELLM_ATTRIBUTION_BODY": "{\"user\":\"6a97344cdf04bf9f053a4098\",\"metadata\":{\"tags\":[\"useCase:harbor-delivery\",\"projectId:6a97344cdf04bf9f053a4098\",\"customerId:65cbc42b32ffab95dd54b864\",\"harborRunId:6b0c433c1ed67e4865f8f2a2\"]}}",
+            "LITELLM_ATTRIBUTION_HEADER": "{\"x-litellm-tags\":\"useCase:harbor-delivery,projectId:6a97344cdf04bf9f053a4098,customerId:65cbc42b32ffab95dd54b864,harborRunId:6b0c433c1ed67e4865f8f2a2\",\"x-litellm-end-user-id\":\"6a97344cdf04bf9f053a4098\"}",
+            "LITELLM_BASE_URL": "https://litellm-proxy.ml.scale.com",
+            "LLM_API_KEY": "${LLM_API_KEY}",
+            "LLM_BASE_URL": "https://litellm-proxy.ml.scale.com",
+            "MUSE_BASE_URL": "https://litellm-proxy.ml.scale.com/v1",
+            "OPENAI_API_BASE": "https://litellm-proxy.ml.scale.com/v1",
+            "OPENAI_API_KEY": "${OPENAI_API_KEY}",
+            "OPENAI_BASE_URL": "https://litellm-proxy.ml.scale.com/v1"
+        }
+    },
+    "environment": {
+        "type": "scale-sandbox",
+        "kwargs": {
+            "customer": "65cbc42b32ffab95dd54b864",
+            "labels": {
+                "harbor.run_id": "6b0c433c1ed67e4865f8f2a2"
+            },
+            "product": "harbor-delivery",
+            "project_id": "6a97344cdf04bf9f053a4098",
+            "team": "gen_ai"
+        }
+    },
+    "job_id": "797d331c-7c5f-482c-9351-227eb9d824a1"
+}

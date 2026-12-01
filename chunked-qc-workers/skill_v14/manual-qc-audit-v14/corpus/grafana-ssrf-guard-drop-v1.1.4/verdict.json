@@ -1,0 +1,24 @@
+{
+  "task_id": "grafana-ssrf-guard-drop",
+  "name": "grafana/ssrf-guard-drop",
+  "version": "1.1.4",
+  "bundle": "../../../../recovered_task_trees/graf",
+  "source": "self-audit",
+  "confidence": "recorded",
+  "date": "2026-11-19 (re-checked 2026-11-23)",
+  "overall": "NOT-READY",
+  "note": "Scored READY on 11-19. The EV5 tier check added on 11-23 then fired on it, which is exactly the kind of regression this corpus exists to keep visible.",
+  "verdicts": {
+    "EV5": {
+      "outcome": "PASS",
+      "note": "Earlier [Fail - Tier Not Recorded] was a CHECK artefact. The tier is not stamped as a metadata field by this run format, but it is recoverable from the evidence: none of L1's or L2's distinctive lines appear in any trajectory, so all 5 trials ran on L0 - the least-hint tier - at 1/5 solves. eval_finder now derives the tier from the agent's own prompt and only fails when neither metadata nor derivation can establish it.",
+      "decision": "corrected-2026-11-23",
+      "kit_gap": "the tier check keyed on a run.log string only one harness format emits"
+    },
+    "EN4": {
+      "outcome": "FAIL",
+      "option": "[Fail - Reproducibility]",
+      "note": "tests/behavior/check.py allows timeout=600 for behavior.sh while [verifier] timeout_sec is 600 and must also cover the judges"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+    "task": {
+        "path": "/home/sandbox/task"
+    },
+    "trial_name": "task__VGXHGpi",
+    "trials_dir": "/home/sandbox/task/trajectories/pass@k/task-20261201-085008",
+    "agent": {
+        "name": "terminus-2",
+        "model_name": "openai/fireworks_ai/deepseek-v4p1-flash-1017",
+        "kwargs": {
+            "api_base": "http://localhost:8091/v1",
+            "llm_kwargs": {
+                "max_tokens": 20480
+            },
+            "record_terminal_session": false,
+            "max_turns": 200,
+            "suppress_max_turns_warning": true,
+            "reasoning_effort": "high"
+        }
+    },
+    "environment": {
+        "type": "docker",
+        "extra_docker_compose": [
+            "/tmp/blackbox-pentest-pass1-assets.n1ShET/agent-root-overlay.yaml"
+        ]
+    },
+    "job_id": "ef3d6361-0125-4ebb-b51a-350966d38539"
+}

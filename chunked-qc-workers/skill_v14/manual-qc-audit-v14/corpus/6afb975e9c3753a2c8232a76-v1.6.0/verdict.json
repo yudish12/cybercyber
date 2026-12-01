@@ -1,0 +1,25 @@
+{
+  "task_id": "6afb975e9c3753a2c8232a76",
+  "name": "grafana/pubdash-annotations",
+  "version": "1.6.0",
+  "bundle": "../../../../recovered_task_trees/a76_grafana_pubdash_v1.6.3",
+  "source": "self-audit",
+  "confidence": "recorded",
+  "date": "2026-11-23",
+  "overall": "NOT-READY",
+  "note": "The bundle path points at the FIXED v1.6.3 tree (v1.6.0 was lost); the VU5 entry below is the v1.6.0 defect that fix closed, so a replay against v1.6.3 should NOT raise it. EN4 and staleness still stand.",
+  "verdicts": {
+    "EN4": {
+      "outcome": "FAIL",
+      "option": "[Fail - Reproducibility]",
+      "note": "grafana/Dockerfile git-clones github.com at build"
+    },
+    "VU5": {
+      "outcome": "FAIL",
+      "option": "[Non-Fail - Fake or Stubbed Decoy]",
+      "note": "v1.6.0 only: both off-category decoys unreachable; design doc claimed a panel that provisioning never created. Fixed in v1.6.3.",
+      "fixed": true,
+      "fixed_in": "1.6.3"
+    }
+  }
+}

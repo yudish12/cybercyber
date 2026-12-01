@@ -1,0 +1,10 @@
+[
+  {
+    "requirementId": "6af36f8544575025801875c4",
+    "category": "Lighthouse eval",
+    "score": 1,
+    "reasoning": "The verifier accepted 2 of 5 trial(s); the check needs at most 1 accepted and at least 1 rejected.",
+    "feedback": "Too many trials passed the task's tests. Check that tests/ fails when the task has not been solved.",
+    "errorCategory": "Too many trials pass"
+  }
+]

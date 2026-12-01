@@ -1,0 +1,15 @@
+{
+  "reward": {
+    "score": 1.0,
+    "criteria": [
+      {
+        "name": "command_succeeds:bash /tests/behavior/behavior.sh",
+        "value": 1.0,
+        "raw": true,
+        "weight": 1.0,
+        "description": "Check that the command `bash /tests/behavior/behavior.sh` exits with code 0"
+      }
+    ],
+    "kind": "programmatic"
+  }
+}

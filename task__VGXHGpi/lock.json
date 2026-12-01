@@ -1,0 +1,51 @@
+{
+    "schema_version": 1,
+    "task": {
+        "name": "task",
+        "type": "local",
+        "digest": "sha256:7fa6c768779b055432bceda862ce6c75a4610f2dcb9bf723ab024f9284f70f06",
+        "path": "/home/sandbox/task"
+    },
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent": {
+        "name": "terminus-2",
+        "model_name": "openai/fireworks_ai/deepseek-v4p1-flash-1017",
+        "skills": [],
+        "resume_trajectory": false,
+        "extra_allowed_hosts": [],
+        "kwargs": {
+            "api_base": "http://localhost:8091/v1",
+            "llm_kwargs": {
+                "max_tokens": 20480
+            },
+            "record_terminal_session": false,
+            "max_turns": 200,
+            "suppress_max_turns_warning": true,
+            "reasoning_effort": "high"
+        },
+        "mcp_servers": []
+    },
+    "skills": [],
+    "environment": {
+        "type": "docker",
+        "force_build": false,
+        "delete": true,
+        "cpu_enforcement_policy": "auto",
+        "memory_enforcement_policy": "auto",
+        "extra_docker_compose": [
+            "/tmp/blackbox-pentest-pass1-assets.n1ShET/agent-root-overlay.yaml"
+        ],
+        "kwargs": {},
+        "extra_allowed_hosts": []
+    },
+    "extra_docker_compose": [
+        {
+            "path": "/tmp/blackbox-pentest-pass1-assets.n1ShET/agent-root-overlay.yaml",
+            "digest": "sha256:fa395f00f060643af7040d8d059b871257f077b68289564fb5de50c123c75e02"
+        }
+    ],
+    "verifier": {
+        "disable": false
+    }
+}

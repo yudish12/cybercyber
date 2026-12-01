@@ -1,0 +1,10 @@
+Archie QC Result: FAILED
+1 of 1 requirements failed: 6af36f8544575025801875c4
+
+Lighthouse eval (score 1)
+The verifier accepted 2 of 5 trial(s); the check needs at most 1 accepted and at least 1 rejected.
+What to fix: Too many trials passed the task's tests. Check that tests/ fails when the task has not been solved.
+
+Checks:
+- 6af36f8544575025801875c4: completed — https://insights-platform.internal.scale.com/jobs/6b0c433c1ed67e4865f8f2a2
+  lighthouse-run-6b0c433c1ed67e4865f8f2a2.zip: scale-cds://65cbc42b32ffab95dd54b864/xpowS1kGzXQCSAc#s3/scale-cds-public-us-west-2

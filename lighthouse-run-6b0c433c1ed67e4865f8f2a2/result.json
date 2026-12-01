@@ -1,0 +1,49 @@
+{
+    "id": "797d331c-7c5f-482c-9351-227eb9d824a1",
+    "started_at": "2026-11-29T15:22:45.285294",
+    "updated_at": "2026-11-29T16:08:58.067937",
+    "finished_at": "2026-11-29T16:08:58.067937",
+    "n_total_trials": 5,
+    "stats": {
+        "n_completed_trials": 5,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "terminus-2__fireworks_ai/deepseek-v4p1-flash-1017__dataset_tasks": {
+                "n_trials": 5,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.4
+                    }
+                ],
+                "pass_at_k": {
+                    "2": 0.7,
+                    "4": 1.0,
+                    "5": 1.0
+                },
+                "reward_stats": {
+                    "reward": {
+                        "1": [
+                            "task__5nmmHqj",
+                            "task__JtGhcj4"
+                        ],
+                        "0": [
+                            "task__r2tQQ89",
+                            "task__L9oV2St",
+                            "task__33s3naF"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 6042505,
+        "n_cache_tokens": 5715384,
+        "n_output_tokens": 594398,
+        "cost_usd": null
+    }
+}
